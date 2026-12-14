@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="TestCases">
+    <test name="TestCases">
+        <classes>
+            <class name="Selenium.BrandFilterTest"/>
+            <class name="Selenium.CategoryFilterTest"/>
+            <class name="Selenium.CategoryFilterMultipleProductsTest"/>
+            <class name="Selenium.mouseActions"/>
+            <class name="Selenium.SortingTest"/>
+        </classes>
+    </test>
+</suite>
